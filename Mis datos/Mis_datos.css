@@ -1,0 +1,107 @@
+body, html{
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    width: 100vw;
+    display: flex ;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: url(ImagenesD/live-4k-uhd-starscape-pmdtctr9oa8imxrg.jpg) center center;
+    background-size: cover;
+}
+
+h1{
+    font-size: 50px;
+    flex-direction: column;
+    justify-content: center;
+    color: blue;
+    margin-bottom: 50px;
+    text-shadow: 0 5px 10px rgb(255, 255, 255);
+}
+
+.pos{
+    display: flex;
+    flex-direction: row;    
+    gap: 30px;            
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;       
+    padding: 10px;
+    max-width: 1200px;
+}
+
+.datos{
+    text-align: center;
+    background: url(ImagenesD/astronauta-perdido-en-el-espacio-5498.jpg) center center;
+    background-size: cover;
+    padding: 40px 60px;  
+    border-radius: 50px;
+    box-shadow: 0 5px 10px rgba(28, 1, 65, 0.8);
+    color: red;
+    text-shadow: 0 5px 10px yellow;
+    min-width: 260px;  
+    font-weight: bold;    
+}
+
+.datos h2{
+    text-align: center;
+    color: rgb(230, 81, 81);
+    font-size: 20px;
+    margin: 0.5px;
+    font-weight: bold;
+}
+
+.boton-redireccion{
+    background-color: #4807b3;
+    color: yellow;
+    padding: 10px 20px;
+    display: inline-block;
+    margin-top: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+}
+
+.boton-redireccion:hover{
+    background-color: #1f0253;
+}
+
+.btn-regreso {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px 20px;
+  background: rgb(240, 67, 24);
+  color: yellow;
+  font-weight: bold;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+  text-shadow: 0 5px 10px yellow;
+}
+
+.btn-regreso:hover {
+  background: #ff0000;
+  transform: scale(1.05);
+}
+
+/* Barra de redes sociales */
+.redes {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 15px;
+}
+
+.redes a {
+  padding: 10px 15px;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.redes a:hover {
+  background: #0077ff;
+}
